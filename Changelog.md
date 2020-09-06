@@ -6,7 +6,7 @@
 * Add font size setting for floater text to settings.json
 * Improve assignment of default characters for officer-less ships
 * PrintChatterChars command: Add battle arg (prints characters for all ships in current battle), fix handling in simulations and menu battles
-* Fix Version Checker support (move version file to GitHub)
+* Fix Version Checker support (moved version file to GitHub)
 * Fix some cases where box chatter printed invalid characters due to smart quotes
 * Update faction tags file a bit
 * Remove some debug messages
