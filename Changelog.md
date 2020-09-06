@@ -1,3 +1,16 @@
+## v1.10 (2020-09-06) ##
+* Add option for enemy chatter
+* Add characters: acecombat_count, blood_caleb, drunk_gopnik, gentleman2, knight_of_ludd
+    * Thanks to Avanitia for a bunch of these
+* darklord character no longer available for steady officers
+* Add font size setting for floater text to settings.json
+* Improve assignment of default characters for officer-less ships
+* PrintChatterChars command: Add battle arg (prints characters for all ships in current battle), fix handling in simulations and menu battles
+* Fix Version Checker support (move version file to GitHub)
+* Fix some cases where box chatter printed invalid characters due to smart quotes
+* Update faction tags file a bit
+* Remove some debug messages
+
 ## v1.9.4 (2020-08-09) ##
 * Add characters compiled by MShadowy: starfox_andross, starfox_area6, starfox_mechbeth, dd_narrator
 * Add/modify some lines for acecombat_torres
