@@ -1,9 +1,9 @@
 ## v1.10.1 (2020-09-26) ##
 * Enemy chatter fixes/improvements
-    * Add antispam for chatter of enemies and default officers
+    * Add antispam for chatter of enemies (and default officers)
+    * Add Blade Breakers and HMI's Mess factions to no-enemy-chatter list 
     * Fix enemy death messages
     * Fix enemies being used for battle start/victory chatter
-    * Add Blade Breakers and HMI's Mess factions to no-enemy-chatter list 
 * Character load failure throws an exception rather than just printing to log
 
 ## v1.10 (2020-09-06) ##
