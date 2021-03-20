@@ -1,3 +1,10 @@
+## v1.10.2 (unreleased) ##
+* Add Project Wingman-style intros for some fleet types
+* New characters: ace, Generals pack
+* Add Domain Resurgent to no-enemy-chatter factions
+* Hulls with no_combat_chatter tag are automatically ignored
+* Update hull/ship name prefix lists
+
 ## v1.10.1 (2020-09-26) ##
 * Enemy chatter fixes/improvements
     * Add antispam for chatter of enemies (and default officers)
