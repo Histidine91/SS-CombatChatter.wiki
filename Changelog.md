@@ -1,5 +1,6 @@
 ## v1.10.2 (unreleased) ##
 * Add Project Wingman-style intros for some fleet types
+    * Will only appear if fleet is not significantly weaker than player
 * New characters: ace, Generals pack
 * Add Domain Resurgent to no-enemy-chatter factions
 * Hulls with no_combat_chatter tag are automatically ignored
