@@ -18,3 +18,37 @@ Intros can be configured for a fleet with the following memory keys:
 * `$chatter_introSplash_name`
 * `$chatter_introSplash_sprite`
 * `$chatter_introSplash_maxPlayerStrength`: If player fleet strength exceeds this value, the intro will not display.
+
+If you don't have access to the fleet, but the flagship hull is known and unique, you can specify a name->sprite mapping in `modSettings.json` (MagicLib's mod configuration file):
+```
+{
+    "chatter":{
+        # fleet logo priority: fleet memory key, then flagship-logo mapping here, then faction roundel here, then faction crest
+        "flagshipToLogoMap":{
+            #"my_hull_id":"path/to/image.png",
+        }
+    }
+}
+```
+
+If a fleet does not have a sprite specified, it defaults to the faction's *roundel* or *crest*. Roundels are a custom logo for the faction (specific to the Combat Chatter mod) and can be defined in `modSettings.json`:
+```
+{
+    "chatter":{
+        "factionRoundels":{
+            "hegemony":"graphics/factions/roundel_hegemony.png",
+            "independent":"graphics/factions/roundel_neutral_traders.png",
+            "luddic_church":"graphics/factions/roundel_luddic_church.png",
+            "luddic_path":"graphics/factions/roundel_luddic_path.png",
+            "persean":"graphics/factions/roundel_persean_league.png",
+            "pirates":"graphics/factions/roundel_pirates.png",
+            "remnant":"graphics/factions/roundel_ai_remnant.png",
+            "sindrian_diktat":"graphics/factions/roundel_sindrian_diktat.png",
+            "tritachyon":"graphics/factions/roundel_tritachyon.png",
+        },
+    }
+}
+```
+(remember to add the files to `settings.json` as well so the game loads them)
+
+If no roundel is specified, the faction crest will be used.
