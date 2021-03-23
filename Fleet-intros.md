@@ -17,9 +17,10 @@ The font can be changed in `settings.json`.
 Intros can be configured for a fleet with the following memory keys:
 * `$chatter_introSplash_name`
 * `$chatter_introSplash_sprite`
+* `$chatter_introSplash_sound`
 * `$chatter_introSplash_maxPlayerStrength`: If player fleet strength exceeds this value, the intro will not display.
 
-If you don't have access to the fleet, but the flagship hull is known and unique, you can specify a name->sprite mapping in `modSettings.json` (MagicLib's mod configuration file):
+If you don't have access to the fleet, but the flagship hull is known and unique, you can specify mappings in `modSettings.json` (MagicLib's mod configuration file):
 ```
 {
     "chatter":{
@@ -27,6 +28,12 @@ If you don't have access to the fleet, but the flagship hull is known and unique
         "flagshipToLogoMap":{
             #"my_hull_id":"path/to/image.png",
         }
+        "flagshipToNameMap":{
+            #"my_hull_id":"Super Ultra Elite Fleet",
+        },
+        "flagshipToSoundMap":{
+            #"my_hull_id":"alarm_sound_id_in_sounds.json",
+        },
     }
 }
 ```
@@ -52,3 +59,10 @@ If a fleet does not have a sprite specified, it defaults to the faction's *round
 (remember to add the files to `settings.json` as well so the game loads them)
 
 If no roundel is specified, the faction crest will be used.
+
+Factions can also have a sound specified:
+```
+        "factionSounds":{
+            "hegemony":"sounds.json_sound_id",
+        },
+```
