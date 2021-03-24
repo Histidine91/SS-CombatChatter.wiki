@@ -56,7 +56,7 @@ If a fleet does not have a sprite specified, it defaults to the faction's *round
     }
 }
 ```
-(remember to add the files to `settings.json` as well so the game loads them)
+(the images don't need to be in settings.json to be loaded, the mod will load them on application start)
 
 If no roundel is specified, the faction crest will be used.
 
