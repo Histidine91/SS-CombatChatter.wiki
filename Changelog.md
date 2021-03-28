@@ -1,3 +1,6 @@
+## v1.11.1 (2021-03-28) ##
+* Mark as Starsector 0.95 compatible, configure dependencies
+
 ## v1.11 (2021-03-24) ##
 * Mod now requires MagicLib!
 * Add Project Wingman-style intros for some fleet types
