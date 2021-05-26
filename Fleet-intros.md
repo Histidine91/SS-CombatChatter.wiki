@@ -18,6 +18,7 @@ Intros can be configured for a fleet with the following memory keys:
 * `$chatter_introSplash_name`
 * `$chatter_introSplash_sprite`
 * `$chatter_introSplash_sound`
+* `$chatter_introSplash_static`
 * `$chatter_introSplash_maxPlayerStrength`: If player fleet strength exceeds this value, the intro will not display.
 
 If you don't have access to the fleet, but the flagship hull is known and unique, you can specify mappings in `modSettings.json` (MagicLib's mod configuration file):
@@ -26,14 +27,15 @@ If you don't have access to the fleet, but the flagship hull is known and unique
     "chatter":{
         # fleet logo priority: fleet memory key, then flagship-logo mapping here, then faction roundel here, then faction crest
         "flagshipToLogoMap":{
-            #"my_hull_id":"path/to/image.png",
+            "my_hull_id":"path/to/image.png",
         }
         "flagshipToNameMap":{
-            #"my_hull_id":"Super Ultra Elite Fleet",
+            "my_hull_id":"Super Ultra Elite Fleet",
         },
         "flagshipToSoundMap":{
-            #"my_hull_id":"alarm_sound_id_in_sounds.json",
+            "my_hull_id":"alarm_sound_id_in_sounds.json",
         },
+        "flagshipsWithStatic":["my_hull_id"],
     }
 }
 ```
