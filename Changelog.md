@@ -1,3 +1,12 @@
+## v1.11.2 (unreleased) ##
+* Fleet intros can have a static effect
+* Intros for Guardian and 0.95's special ships
+* Add characters: pw_crimson1, pw_prez
+* Set character console command works for AI core captains
+* Set intro splash name for person bounty fleets to the target person's name (can be toggled in settings.json)
+* Fix a potential error when using SetChatterChar in campaign
+* Fix text height autoscaling
+
 ## v1.11.1 (2021-03-28) ##
 * Mark as Starsector 0.95 compatible, configure dependencies
 
