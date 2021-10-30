@@ -1,6 +1,6 @@
-## v1.11.3 (2021-10-30) ##
+## v1.11.3 (2021-10-31) ##
 * New original characters by Seele: agent, corpo, merc, negotiator
-* New third-party character: acecombat_archange, acecombat_pixy, acecombat_sacs, d2_drifter, d2_shaxx, deadsun_executor, pw_comic, pw_diplomat, pw_galaxy, pw_kaiser, startrek_federation
+* New third-party characters: acecombat_archange, acecombat_pixy, acecombat_sacs, d2_drifter, d2_shaxx, deadsun_executor, pw_comic, pw_diplomat, pw_galaxy, pw_kaiser, startrek_federation
     * Thanks to AlexAtheos, Arcalane, Avanitia and Unit9461 for compiling these
 * Add setting to restrict AI officers to certain characters (defined in `character_factions.csv`)
 * Fleet intros can be enforced for certain factions as well as fleet types
