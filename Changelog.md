@@ -1,3 +1,8 @@
+## v1.11.4 (2021-11-10) ##
+* Remove gender and personality restrictions when picking characters for AI cores
+    * Also otherwise expand characters available to AI officers
+* Fix some typos
+
 ## v1.11.3 (2021-10-31) ##
 * New original characters by Seele: agent, corpo, merc, negotiator
 * New third-party characters: acecombat_archange, acecombat_pixy, acecombat_sacs, d2_drifter, d2_shaxx, deadsun_executor, pw_comic, pw_diplomat, pw_galaxy, pw_kaiser, startrek_federation
