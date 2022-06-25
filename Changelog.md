@@ -1,3 +1,15 @@
+## v1.12 (2022-06-25) ##
+* Add new characters
+    * Compiled by imba512: duke_nukem, sc_battlecruiser, tf2_soldier
+    * Compiled by Bullet: dd_reynauld, drg_miner, drg_missioncontrol, me_quarian
+* Various text tweaks to existing characters
+* `PrintChatterChars` command includes the ship the officer is on, if any
+* `noEnemyChatterFactions` also applies to NPC allies (so Remnant allies won't talk by default)
+* Fix ships having wrong character when using Neural Link
+* Chatter box properly handles non-standard portrait sizes
+* Update character faction config
+* Get ship name prefixes from FactionAPI instead of reading a manually created CSV
+
 ## v1.11.4 (2021-11-10) ##
 * Remove gender and personality restrictions when picking characters for AI cores
     * Also otherwise expand characters available to AI officers
