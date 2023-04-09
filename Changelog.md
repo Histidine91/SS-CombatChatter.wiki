@@ -1,3 +1,38 @@
+## v1.13 (unreleased) ##
+### New characters ###
+Thanks to Zumberge and Bulletkin for most of these.
+* sunrider_lynn
+* tf2_engineer
+* hl1_barney
+* hl1_scientist
+* ruina_binah
+* ruina_chesed
+* ruina_gebura
+* ruina_hod
+* ruina_hokma
+* ruina_malkuth
+* ruina_myo
+* ruina_netzach
+* ruina_roland
+* ruina_tiphereth
+* ruina_yesod
+* warframe_cephaloncy
+* roman
+* binary
+* shortphrases
+* salvager
+* sophisticated
+* hotshot
+* passionate
+
+### Other functionality ###
+* Settings can be modified ingame with LunaLib
+* Try to handle Starsector UI scaling
+* SetChatterChar command no longer requires exact character ID match
+* Can substitute officer name, player name, and ship name/class into chatter lines
+* Don't load blank CSV entries
+* Some line additions
+
 ## v1.12 (2022-06-25) ##
 * Add new characters
     * Compiled by imba512: duke_nukem, sc_battlecruiser, tf2_soldier
