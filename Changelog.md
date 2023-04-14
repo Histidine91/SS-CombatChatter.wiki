@@ -1,4 +1,8 @@
-## v1.13 (unreleased) ##
+## v1.13.1 (unreleased) ##
+* Fix ingame changes in Luna config not applying
+* Fix player name substitution
+
+## v1.13 (2023-04-09, closed beta only) ##
 ### New characters ###
 Thanks to Zumberge and Bulletkin for most of these.
 * sunrider_lynn
