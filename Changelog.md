@@ -1,4 +1,4 @@
-## v1.13.1 (unreleased) ##
+## v1.13.1 (2023-04-14) ##
 * Fix ingame changes in Luna config not applying
 * Fix player name substitution
 
