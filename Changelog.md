@@ -1,3 +1,7 @@
+## v1.13.2 (2023-05-06) ##
+* Compatibility with Starsector 0.96, MagicLib 1.0.0 and LunaLib 1.7.0
+* Remove minor log spam
+
 ## v1.13.1 (2023-04-14) ##
 * Fix ingame changes in Luna config not applying
 * Fix player name substitution
