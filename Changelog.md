@@ -1,6 +1,7 @@
 ## v1.14.0 (unreleased) ##
 * Add dragonsdogma_pawn character compiled by atreg
 * Implement a system where characters can reply to each other
+* Message box draws while command UI is active
 * Make hull damage and out-of-missile messages be almost always played
     * Previously they could be blocked if too much talking was going on
 * Automated ships with no AI core installed will not talk (warning messages and such will still appear)
