@@ -1,4 +1,4 @@
-## v1.14.0 (unreleased) ##
+## v1.14.0 (2023-11-18) ##
 * Add dragonsdogma_pawn character compiled by atreg
 * Implement a system where characters can reply to each other
 * Message box draws while command UI is active
