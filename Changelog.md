@@ -1,6 +1,7 @@
 ## v1.15.0 (2025-04-05) ##
-* Update for Starsector 0.98a
+* Update for Starsector 0.98
 * Add a system for intro splashes when fighting a faction for the first time
+* Fix overload and out-of-missile messages being filtered out
 
 ## v1.14.2 (2024-09-28) ##
 * New characters by Bjarl: soase_tec_transport, military_1, military_2, military_3, military_4, robotic_2, robotic_3, robotic_4, robotic_5, church_1, church_2, corpo_2
