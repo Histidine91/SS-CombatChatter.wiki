@@ -1,3 +1,11 @@
+## v1.15.1 (2025-11-22) ##
+* Chatter characters can be assigned from LunaLib's refit additional options
+* Add enemy-related line substitutions (commander, flagship and faction)
+* Refactor ignored ship handling; allow ignoring by variant tag
+* Floating text lifetime based on text length; font size configurable in LunaLib mod settings
+* Fix a few typos
+* Clean up some error logging
+
 ## v1.15.0 (2025-04-05) ##
 * Update for Starsector 0.98
 * Add a system for intro splashes when fighting a faction for the first time
