@@ -3,6 +3,7 @@
 * Add enemy-related line substitutions (commander, flagship and faction)
 * Refactor ignored ship handling; allow ignoring by variant tag
 * Floating text lifetime based on text length; font size configurable in LunaLib mod settings
+* Disable enemy chatter for Threat and Dweller (for now?)
 * Fix a few typos
 * Clean up some error logging
 
