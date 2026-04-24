@@ -1,3 +1,11 @@
+## v1.15.2 (2026-04-25) ##
+* Character picker in refit additional options has some sorting; shows character IDs; can be used on non-officered ships
+    * The generic officers are replaced when ship is stored or a 'real' officer is assigned and unassigned, so chatter character will also need to be repicked in that case
+* Add characters: menace_pirate, menace_rewa, menace_exconde
+* Add settings.json toggle for floating text
+* Threat and Dweller marked as no-chatter factions
+* Other scripts/mods can access the ignored ships map in combat plugin
+
 ## v1.15.1 (2025-11-22) ##
 * Chatter characters can be assigned from LunaLib's refit additional options
 * Add enemy-related line substitutions (commander, flagship and faction)
