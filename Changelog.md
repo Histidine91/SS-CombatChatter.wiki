@@ -1,3 +1,9 @@
+## v1.15.3 (2026-12-03) ##
+* Add character: acecombat_toprak
+* Add 'min DP fraction for chatter' setting (mutes ships below a certain fraction of currently deployed DP)
+* Can mute an officer by setting its character to 'none'
+* Add handling for Sindrian Reformers
+
 ## v1.15.2 (2026-04-25) ##
 * Character picker in refit additional options has some sorting; shows character IDs; can be used on non-officered ships
     * The generic officers are replaced when ship is stored or a 'real' officer is assigned and unassigned, so chatter character will also need to be repicked in that case
